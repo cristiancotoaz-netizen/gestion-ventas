@@ -1,0 +1,22 @@
+PAQUETE SQL - SISTEMA DE GESTION DE VENTAS
+Evidencia SENA: GA6-220501096-AA2-EV01
+Uso: XAMPP + phpMyAdmin
+
+ORDEN RECOMENDADO:
+1. Inicia Apache y MySQL desde XAMPP.
+2. Abre http://localhost/phpmyadmin/
+3. En phpMyAdmin, abre la pestaña SQL y ejecuta:
+   01_crear_base_y_tablas.sql
+4. Ejecuta:
+   02_insertar_datos.sql
+5. Ejecuta las consultas de:
+   03_consultas_sql.sql
+6. Los archivos 04 y 05 son ejemplos complementarios.
+
+NOTAS:
+- Los archivos .sql se pueden abrir con Bloc de notas y copiar/pegar en la pestaña SQL.
+- También puedes importar un archivo .sql desde la pestaña Importar de phpMyAdmin.
+- El archivo 04 contiene ejemplos de UPDATE y un DELETE comentado para evitar borrar datos accidentalmente.
+- El archivo 05 agrega la columna direccion. Ejecuta ese ALTER TABLE solo una vez.
+- Si ejecutas nuevamente el archivo de inserciones, los campos UNIQUE de documento y correo pueden generar error porque los datos ya existen.
+- Usa capturas reales de tu ejecución para la evidencia.
